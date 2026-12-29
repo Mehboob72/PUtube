@@ -1,6 +1,6 @@
 # PUtube
 
-An Android app by One Studio for watching YouTube's mobile site, with the uBlock Origin ad blocker built in.
+An Android app by Huzi Studio for watching YouTube's mobile site, with the uBlock Origin ad blocker built in.
 
 **[Download PUtube.apk](https://github.com/Mehboob72/PUtube/releases/latest/download/PUtube.apk)** (105 MB, Android 8 or newer, 64-bit phones)
 
