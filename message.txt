@@ -1,0 +1,8 @@
+# To send a message to everyone who uses PUtube, write it at the bottom, without the # sign, like this:
+#
+# Title: Eid Mubarak!
+# Text: Best wishes from Huzi Studio. Thank you for using PUtube.
+# Link: https://github.com/Mehboob72/PUtube
+#
+# The Link line is optional. Then press "Commit changes". That sends it, and it cannot be undone.
+# To stop a message, delete it again. Lines that start with # are never sent.
